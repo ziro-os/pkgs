@@ -1,6 +1,6 @@
 {
   "name": "tailscale",
-  "version": "1.106.4",
+  "version": "1.106.5",
   "description": "Tailscale: reach this host over your tailnet (runs unprivileged, nothing open by default; ziroctl tailscale up)",
   "min_memory_mb": 512,
   "settings": [
@@ -25,29 +25,29 @@
   ],
   "artifacts": [
     {
-      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.4/tailscaled-linux-amd64",
-      "sha256": "cd3b87de81ef21bc312c0ea16339264593e1f6671df45ddd0e31b82d6c54d6b0",
+      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.5/tailscaled-linux-amd64",
+      "sha256": "5cd80d166bce922da0acc8fcb9b5cd4729266cffe5da29fa21ea3bdfc313ee75",
       "path": "/var/lib/ziro/plugins/tailscale/tailscaled",
       "mode": "0755",
       "arch": "x86_64"
     },
     {
-      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.4/tailscale-linux-amd64",
-      "sha256": "b96607410afcb8e8d24d03ae98ab34202879955e5b6742f08db590d73d0a6f88",
+      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.5/tailscale-linux-amd64",
+      "sha256": "0d56f6e3fea784d8a85643ad638224f397206e6aa1993e4ad17440714709446d",
       "path": "/var/lib/ziro/plugins/tailscale/tailscale",
       "mode": "0755",
       "arch": "x86_64"
     },
     {
-      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.4/tailscaled-linux-arm64",
-      "sha256": "809ee38942ec903502357dc664d34c62258c5589456cbb939aa715b0a08203c3",
+      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.5/tailscaled-linux-arm64",
+      "sha256": "d2f50bb6fcb8cc2cfa74bbae3413babb16c88d0e5d2af7412d60e4afa6a0ddaa",
       "path": "/var/lib/ziro/plugins/tailscale/tailscaled",
       "mode": "0755",
       "arch": "aarch64"
     },
     {
-      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.4/tailscale-linux-arm64",
-      "sha256": "701dfbd9be1a5170423bd5b01a6e8d21d27cfc692915b5bc28d0557dc8320629",
+      "url": "https://github.com/ziro-os/pkgs/releases/download/tailscale-1.106.5/tailscale-linux-arm64",
+      "sha256": "7fcd46e84d1740b4226b261e1662b6dc511c75e7f270cff5eb8077df79522834",
       "path": "/var/lib/ziro/plugins/tailscale/tailscale",
       "mode": "0755",
       "arch": "aarch64"
