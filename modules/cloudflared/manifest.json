@@ -1,6 +1,6 @@
 {
   "name": "cloudflared",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "description": "Cloudflare Tunnel: publish services without a public IP, with optional Zero Trust Access (ziroctl cf)",
   "settings": [
     {
@@ -12,15 +12,15 @@
   ],
   "artifacts": [
     {
-      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-amd64",
-      "sha256": "0b11d07d65a43a66da5f9a883a8defe8aa5da0d69b4cfcf461601cd32cbf7657",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64",
+      "sha256": "758796d8fdea3c095a6899865e50a7a80b99d12d63a6e0e881ac14dcb1da51c2",
       "path": "/var/lib/ziro/plugins/cloudflared/cloudflared",
       "mode": "0755",
       "arch": "x86_64"
     },
     {
-      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-arm64",
-      "sha256": "b577984c074b37547753266775915340caf31b43893d26f62093bec172b89ae9",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-arm64",
+      "sha256": "4dcab96c353485a9b7f3919c2762f2875560553469460c821a696b6f16e2d947",
       "path": "/var/lib/ziro/plugins/cloudflared/cloudflared",
       "mode": "0755",
       "arch": "aarch64"
